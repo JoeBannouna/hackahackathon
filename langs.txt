@@ -1,0 +1,20 @@
+Python
+JavaScript/TypeScript
+Java
+C#
+C++
+Rust
+Go (Golang)
+PHP
+Ruby
+Scala
+Elixir
+Haskell
+C
+Perl
+Fortran
+Zig
+Mojo
+Gleam
+Luau / Lua
+Julia
